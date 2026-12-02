@@ -1,37 +1,7 @@
 {
-  "generated_at": "2026-11-30T17:45:42Z",
+  "generated_at": "2026-12-02T00:41:45Z",
   "window_days": 14,
   "fixtures": [
-    {
-      "id": "fd-SA-558510",
-      "kickoff_utc": "2026-11-30T19:45:00Z",
-      "competition": "Serie A",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Cagliari",
-      "away": "Milan",
-      "matchday": "Matchday 13"
-    },
-    {
-      "id": "fd-PD-564763",
-      "kickoff_utc": "2026-11-30T20:00:00Z",
-      "competition": "La Liga",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Espanyol",
-      "away": "Getafe",
-      "matchday": "Matchday 14"
-    },
-    {
-      "id": "fd-PL-560668",
-      "kickoff_utc": "2026-12-01T20:00:00Z",
-      "competition": "Premier League",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Coventry City",
-      "away": "Ipswich Town",
-      "matchday": "Matchday 13"
-    },
     {
       "id": "fd-PD-564855",
       "kickoff_utc": "2026-12-02T18:00:00Z",
@@ -1261,6 +1231,36 @@
       "home": "Atalanta",
       "away": "Genoa",
       "matchday": "Matchday 15"
+    },
+    {
+      "id": "fd-SA-558496",
+      "kickoff_utc": "2026-12-14T19:45:00Z",
+      "competition": "Serie A",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Juventus",
+      "away": "Monza",
+      "matchday": "Matchday 15"
+    },
+    {
+      "id": "fd-PL-560684",
+      "kickoff_utc": "2026-12-14T20:00:00Z",
+      "competition": "Premier League",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Hull City",
+      "away": "Tottenham",
+      "matchday": "Matchday 15"
+    },
+    {
+      "id": "fd-PD-564778",
+      "kickoff_utc": "2026-12-14T20:00:00Z",
+      "competition": "La Liga",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Espanyol",
+      "away": "Celta",
+      "matchday": "Matchday 16"
     }
   ]
 }
