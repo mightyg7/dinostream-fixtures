@@ -1,127 +1,7 @@
 {
-  "generated_at": "2026-12-04T06:34:12Z",
+  "generated_at": "2026-12-05T14:53:35Z",
   "window_days": 14,
   "fixtures": [
-    {
-      "id": "fd-BL1-565882",
-      "kickoff_utc": "2026-12-04T19:30:00Z",
-      "competition": "Bundesliga",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Bayern",
-      "away": "SC Paderborn",
-      "matchday": "Matchday 12"
-    },
-    {
-      "id": "fd-SA-558502",
-      "kickoff_utc": "2026-12-04T19:45:00Z",
-      "competition": "Serie A",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Bologna",
-      "away": "Roma",
-      "matchday": "Matchday 14"
-    },
-    {
-      "id": "fd-FL1-559609",
-      "kickoff_utc": "2026-12-04T19:45:00Z",
-      "competition": "Ligue 1",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Toulouse",
-      "away": "PSG",
-      "matchday": "Matchday 13"
-    },
-    {
-      "id": "fd-PD-564770",
-      "kickoff_utc": "2026-12-04T20:00:00Z",
-      "competition": "La Liga",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Alav\u00e9s",
-      "away": "Espanyol",
-      "matchday": "Matchday 15"
-    },
-    {
-      "id": "fd-PL-560676",
-      "kickoff_utc": "2026-12-05T12:30:00Z",
-      "competition": "Premier League",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Chelsea",
-      "away": "Liverpool",
-      "matchday": "Matchday 14"
-    },
-    {
-      "id": "fd-PD-564772",
-      "kickoff_utc": "2026-12-05T13:00:00Z",
-      "competition": "La Liga",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Santander",
-      "away": "Deportivo",
-      "matchday": "Matchday 15"
-    },
-    {
-      "id": "fd-SA-558507",
-      "kickoff_utc": "2026-12-05T14:00:00Z",
-      "competition": "Serie A",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Monza",
-      "away": "Como 1907",
-      "matchday": "Matchday 14"
-    },
-    {
-      "id": "fd-BL1-565875",
-      "kickoff_utc": "2026-12-05T14:30:00Z",
-      "competition": "Bundesliga",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Union Berlin",
-      "away": "HSV",
-      "matchday": "Matchday 12"
-    },
-    {
-      "id": "fd-BL1-565877",
-      "kickoff_utc": "2026-12-05T14:30:00Z",
-      "competition": "Bundesliga",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Leverkusen",
-      "away": "M'gladbach",
-      "matchday": "Matchday 12"
-    },
-    {
-      "id": "fd-BL1-565879",
-      "kickoff_utc": "2026-12-05T14:30:00Z",
-      "competition": "Bundesliga",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "RB Leipzig",
-      "away": "Mainz",
-      "matchday": "Matchday 12"
-    },
-    {
-      "id": "fd-BL1-565881",
-      "kickoff_utc": "2026-12-05T14:30:00Z",
-      "competition": "Bundesliga",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Freiburg",
-      "away": "Hoffenheim",
-      "matchday": "Matchday 12"
-    },
-    {
-      "id": "fd-BL1-565883",
-      "kickoff_utc": "2026-12-05T14:30:00Z",
-      "competition": "Bundesliga",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Augsburg",
-      "away": "1. FC K\u00f6ln",
-      "matchday": "Matchday 12"
-    },
     {
       "id": "fd-PL-560673",
       "kickoff_utc": "2026-12-05T15:00:00Z",
@@ -1151,6 +1031,106 @@
       "home": "Espanyol",
       "away": "Celta",
       "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-SA-558482",
+      "kickoff_utc": "2026-12-18T17:30:00Z",
+      "competition": "Serie A",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-BL1-565894",
+      "kickoff_utc": "2026-12-18T19:30:00Z",
+      "competition": "Bundesliga",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Bayern",
+      "away": "Bremen",
+      "matchday": "Matchday 14"
+    },
+    {
+      "id": "fd-SA-558486",
+      "kickoff_utc": "2026-12-18T19:45:00Z",
+      "competition": "Serie A",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Lecce",
+      "away": "Inter",
+      "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-PL-560695",
+      "kickoff_utc": "2026-12-19T12:30:00Z",
+      "competition": "Premier League",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Brentford",
+      "away": "Newcastle",
+      "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-PD-564797",
+      "kickoff_utc": "2026-12-19T13:00:00Z",
+      "competition": "La Liga",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Sevilla FC",
+      "away": "Santander",
+      "matchday": "Matchday 17"
+    },
+    {
+      "id": "fd-SA-558480",
+      "kickoff_utc": "2026-12-19T14:00:00Z",
+      "competition": "Serie A",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Sassuolo",
+      "away": "Parma",
+      "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-BL1-565895",
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "competition": "Bundesliga",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Elversberg",
+      "away": "HSV",
+      "matchday": "Matchday 14"
+    },
+    {
+      "id": "fd-BL1-565896",
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "competition": "Bundesliga",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Leverkusen",
+      "away": "Frankfurt",
+      "matchday": "Matchday 14"
+    },
+    {
+      "id": "fd-BL1-565899",
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "competition": "Bundesliga",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Mainz",
+      "away": "1. FC K\u00f6ln",
+      "matchday": "Matchday 14"
+    },
+    {
+      "id": "fd-BL1-565901",
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "competition": "Bundesliga",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Augsburg",
+      "away": "SC Paderborn",
+      "matchday": "Matchday 14"
     }
   ]
 }
