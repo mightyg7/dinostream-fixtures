@@ -1,247 +1,7 @@
 {
-  "generated_at": "2026-12-05T14:53:35Z",
+  "generated_at": "2026-12-06T14:52:25Z",
   "window_days": 14,
   "fixtures": [
-    {
-      "id": "fd-PL-560673",
-      "kickoff_utc": "2026-12-05T15:00:00Z",
-      "competition": "Premier League",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Man United",
-      "away": "Coventry City",
-      "matchday": "Matchday 14"
-    },
-    {
-      "id": "fd-PL-560674",
-      "kickoff_utc": "2026-12-05T15:00:00Z",
-      "competition": "Premier League",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Leeds United",
-      "away": "Ipswich Town",
-      "matchday": "Matchday 14"
-    },
-    {
-      "id": "fd-PL-560678",
-      "kickoff_utc": "2026-12-05T15:00:00Z",
-      "competition": "Premier League",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Bournemouth",
-      "away": "Hull City",
-      "matchday": "Matchday 14"
-    },
-    {
-      "id": "fd-PL-560679",
-      "kickoff_utc": "2026-12-05T15:00:00Z",
-      "competition": "Premier League",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Aston Villa",
-      "away": "Crystal Palace",
-      "matchday": "Matchday 14"
-    },
-    {
-      "id": "fd-PD-564777",
-      "kickoff_utc": "2026-12-05T15:15:00Z",
-      "competition": "La Liga",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Rayo Vallecano",
-      "away": "Levante",
-      "matchday": "Matchday 15"
-    },
-    {
-      "id": "fd-FL1-559606",
-      "kickoff_utc": "2026-12-05T16:15:00Z",
-      "competition": "Ligue 1",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Lille",
-      "away": "Auxerre",
-      "matchday": "Matchday 13"
-    },
-    {
-      "id": "fd-SA-558501",
-      "kickoff_utc": "2026-12-05T17:00:00Z",
-      "competition": "Serie A",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Frosinone",
-      "away": "Inter",
-      "matchday": "Matchday 14"
-    },
-    {
-      "id": "fd-PL-560680",
-      "kickoff_utc": "2026-12-05T17:30:00Z",
-      "competition": "Premier League",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Nottingham",
-      "away": "Brighton Hove",
-      "matchday": "Matchday 14"
-    },
-    {
-      "id": "fd-PD-564776",
-      "kickoff_utc": "2026-12-05T17:30:00Z",
-      "competition": "La Liga",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Villarreal",
-      "away": "Real Sociedad",
-      "matchday": "Matchday 15"
-    },
-    {
-      "id": "fd-BL1-565878",
-      "kickoff_utc": "2026-12-05T17:30:00Z",
-      "competition": "Bundesliga",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Frankfurt",
-      "away": "Bremen",
-      "matchday": "Matchday 12"
-    },
-    {
-      "id": "fd-SA-558508",
-      "kickoff_utc": "2026-12-05T19:45:00Z",
-      "competition": "Serie A",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Napoli",
-      "away": "Lecce",
-      "matchday": "Matchday 14"
-    },
-    {
-      "id": "fd-FL1-559604",
-      "kickoff_utc": "2026-12-05T19:45:00Z",
-      "competition": "Ligue 1",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Monaco",
-      "away": "Angers SCO",
-      "matchday": "Matchday 13"
-    },
-    {
-      "id": "fd-FL1-559605",
-      "kickoff_utc": "2026-12-05T19:45:00Z",
-      "competition": "Ligue 1",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "RC Lens",
-      "away": "Le Havre",
-      "matchday": "Matchday 13"
-    },
-    {
-      "id": "fd-FL1-559610",
-      "kickoff_utc": "2026-12-05T19:45:00Z",
-      "competition": "Ligue 1",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Strasbourg",
-      "away": "Lorient",
-      "matchday": "Matchday 13"
-    },
-    {
-      "id": "fd-FL1-559611",
-      "kickoff_utc": "2026-12-05T19:45:00Z",
-      "competition": "Ligue 1",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Paris FC",
-      "away": "Le Mans",
-      "matchday": "Matchday 13"
-    },
-    {
-      "id": "fd-PL-560677",
-      "kickoff_utc": "2026-12-05T20:00:00Z",
-      "competition": "Premier League",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Brentford",
-      "away": "Man City",
-      "matchday": "Matchday 14"
-    },
-    {
-      "id": "fd-PD-564773",
-      "kickoff_utc": "2026-12-05T20:00:00Z",
-      "competition": "La Liga",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Bar\u00e7a",
-      "away": "Celta",
-      "matchday": "Matchday 15"
-    },
-    {
-      "id": "fd-SA-558499",
-      "kickoff_utc": "2026-12-06T11:30:00Z",
-      "competition": "Serie A",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Genoa",
-      "away": "Torino",
-      "matchday": "Matchday 14"
-    },
-    {
-      "id": "fd-PD-564768",
-      "kickoff_utc": "2026-12-06T13:00:00Z",
-      "competition": "La Liga",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Osasuna",
-      "away": "Elche",
-      "matchday": "Matchday 15"
-    },
-    {
-      "id": "fd-PL-560675",
-      "kickoff_utc": "2026-12-06T14:00:00Z",
-      "competition": "Premier League",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Newcastle",
-      "away": "Sunderland",
-      "matchday": "Matchday 14"
-    },
-    {
-      "id": "fd-PL-560681",
-      "kickoff_utc": "2026-12-06T14:00:00Z",
-      "competition": "Premier League",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Everton",
-      "away": "Fulham",
-      "matchday": "Matchday 14"
-    },
-    {
-      "id": "fd-SA-558504",
-      "kickoff_utc": "2026-12-06T14:00:00Z",
-      "competition": "Serie A",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Lazio",
-      "away": "Atalanta",
-      "matchday": "Matchday 14"
-    },
-    {
-      "id": "fd-FL1-559603",
-      "kickoff_utc": "2026-12-06T14:00:00Z",
-      "competition": "Ligue 1",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Troyes",
-      "away": "Olympique Lyon",
-      "matchday": "Matchday 13"
-    },
-    {
-      "id": "fd-BL1-565876",
-      "kickoff_utc": "2026-12-06T14:30:00Z",
-      "competition": "Bundesliga",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Schalke",
-      "away": "Dortmund",
-      "matchday": "Matchday 12"
-    },
     {
       "id": "fd-PD-564775",
       "kickoff_utc": "2026-12-06T15:15:00Z",
@@ -1130,6 +890,186 @@
       "season": "2026-2027",
       "home": "Augsburg",
       "away": "SC Paderborn",
+      "matchday": "Matchday 14"
+    },
+    {
+      "id": "fd-PL-560692",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "competition": "Premier League",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Leeds United",
+      "away": "Fulham",
+      "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-PL-560696",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "competition": "Premier League",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Man City",
+      "away": "Hull City",
+      "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-PL-560698",
+      "kickoff_utc": "2026-12-19T15:00:00Z",
+      "competition": "Premier League",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Bournemouth",
+      "away": "Coventry City",
+      "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-PD-564791",
+      "kickoff_utc": "2026-12-19T15:15:00Z",
+      "competition": "La Liga",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Valencia",
+      "away": "Espanyol",
+      "matchday": "Matchday 17"
+    },
+    {
+      "id": "fd-SA-558479",
+      "kickoff_utc": "2026-12-19T17:00:00Z",
+      "competition": "Serie A",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Milan",
+      "away": "Como 1907",
+      "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-PL-560700",
+      "kickoff_utc": "2026-12-19T17:30:00Z",
+      "competition": "Premier League",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Liverpool",
+      "away": "Tottenham",
+      "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-PD-564792",
+      "kickoff_utc": "2026-12-19T17:30:00Z",
+      "competition": "La Liga",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Osasuna",
+      "away": "Villarreal",
+      "matchday": "Matchday 17"
+    },
+    {
+      "id": "fd-BL1-565898",
+      "kickoff_utc": "2026-12-19T17:30:00Z",
+      "competition": "Bundesliga",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "RB Leipzig",
+      "away": "Dortmund",
+      "matchday": "Matchday 14"
+    },
+    {
+      "id": "fd-SA-558481",
+      "kickoff_utc": "2026-12-19T19:45:00Z",
+      "competition": "Serie A",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Roma",
+      "away": "Juventus",
+      "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-PD-564793",
+      "kickoff_utc": "2026-12-19T20:00:00Z",
+      "competition": "La Liga",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Bar\u00e7a",
+      "away": "Real Sociedad",
+      "matchday": "Matchday 17"
+    },
+    {
+      "id": "fd-SA-558484",
+      "kickoff_utc": "2026-12-20T11:30:00Z",
+      "competition": "Serie A",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-PD-564795",
+      "kickoff_utc": "2026-12-20T13:00:00Z",
+      "competition": "La Liga",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Rayo Vallecano",
+      "away": "M\u00e1laga",
+      "matchday": "Matchday 17"
+    },
+    {
+      "id": "fd-PL-560693",
+      "kickoff_utc": "2026-12-20T14:00:00Z",
+      "competition": "Premier League",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Brighton Hove",
+      "away": "Ipswich Town",
+      "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-PL-560694",
+      "kickoff_utc": "2026-12-20T14:00:00Z",
+      "competition": "Premier League",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Nottingham",
+      "away": "Everton",
+      "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-PL-560697",
+      "kickoff_utc": "2026-12-20T14:00:00Z",
+      "competition": "Premier League",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-SA-558487",
+      "kickoff_utc": "2026-12-20T14:00:00Z",
+      "competition": "Serie A",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Torino",
+      "away": "Cagliari",
+      "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-SA-558488",
+      "kickoff_utc": "2026-12-20T14:00:00Z",
+      "competition": "Serie A",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Venezia FC",
+      "away": "Monza",
+      "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-BL1-565897",
+      "kickoff_utc": "2026-12-20T14:30:00Z",
+      "competition": "Bundesliga",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Freiburg",
+      "away": "Stuttgart",
       "matchday": "Matchday 14"
     }
   ]
