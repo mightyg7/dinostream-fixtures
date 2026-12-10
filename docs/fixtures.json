@@ -1,77 +1,7 @@
 {
-  "generated_at": "2026-12-09T19:39:39Z",
+  "generated_at": "2026-12-10T21:36:29Z",
   "window_days": 14,
   "fixtures": [
-    {
-      "id": "fd-CL-575280",
-      "kickoff_utc": "2026-12-09T20:00:00Z",
-      "competition": "UEFA Champions League",
-      "competition_group": "cup",
-      "season": "2026-2027",
-      "home": "Arsenal",
-      "away": "Real Madrid",
-      "matchday": "Matchday 6"
-    },
-    {
-      "id": "fd-CL-575286",
-      "kickoff_utc": "2026-12-09T20:00:00Z",
-      "competition": "UEFA Champions League",
-      "competition_group": "cup",
-      "season": "2026-2027",
-      "home": "Dortmund",
-      "away": "Inter",
-      "matchday": "Matchday 6"
-    },
-    {
-      "id": "fd-CL-575290",
-      "kickoff_utc": "2026-12-09T20:00:00Z",
-      "competition": "UEFA Champions League",
-      "competition_group": "cup",
-      "season": "2026-2027",
-      "home": "PSV",
-      "away": "Atleti",
-      "matchday": "Matchday 6"
-    },
-    {
-      "id": "fd-CL-575295",
-      "kickoff_utc": "2026-12-09T20:00:00Z",
-      "competition": "UEFA Champions League",
-      "competition_group": "cup",
-      "season": "2026-2027",
-      "home": "Liverpool",
-      "away": "Porto",
-      "matchday": "Matchday 6"
-    },
-    {
-      "id": "fd-CL-575315",
-      "kickoff_utc": "2026-12-09T20:00:00Z",
-      "competition": "UEFA Champions League",
-      "competition_group": "cup",
-      "season": "2026-2027",
-      "home": "RC Lens",
-      "away": "Bod\u00f8/Glimt",
-      "matchday": "Matchday 6"
-    },
-    {
-      "id": "fd-CL-575317",
-      "kickoff_utc": "2026-12-09T20:00:00Z",
-      "competition": "UEFA Champions League",
-      "competition_group": "cup",
-      "season": "2026-2027",
-      "home": "LASK",
-      "away": "Fenerbah\u00e7e",
-      "matchday": "Matchday 6"
-    },
-    {
-      "id": "fd-CL-575322",
-      "kickoff_utc": "2026-12-09T20:00:00Z",
-      "competition": "UEFA Champions League",
-      "competition_group": "cup",
-      "season": "2026-2027",
-      "home": "Stuttgart",
-      "away": "Lille",
-      "matchday": "Matchday 6"
-    },
     {
       "id": "fd-BL1-565888",
       "kickoff_utc": "2026-12-11T19:30:00Z",
