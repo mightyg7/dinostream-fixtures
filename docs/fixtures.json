@@ -1,37 +1,7 @@
 {
-  "generated_at": "2026-12-18T11:45:50Z",
+  "generated_at": "2026-12-19T11:13:22Z",
   "window_days": 14,
   "fixtures": [
-    {
-      "id": "fd-SA-558482",
-      "kickoff_utc": "2026-12-18T17:30:00Z",
-      "competition": "Serie A",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Frosinone",
-      "away": "Lazio",
-      "matchday": "Matchday 16"
-    },
-    {
-      "id": "fd-BL1-565894",
-      "kickoff_utc": "2026-12-18T19:30:00Z",
-      "competition": "Bundesliga",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Bayern",
-      "away": "Bremen",
-      "matchday": "Matchday 14"
-    },
-    {
-      "id": "fd-SA-558486",
-      "kickoff_utc": "2026-12-18T19:45:00Z",
-      "competition": "Serie A",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Lecce",
-      "away": "Inter",
-      "matchday": "Matchday 16"
-    },
     {
       "id": "fd-PL-560695",
       "kickoff_utc": "2026-12-19T12:30:00Z",
@@ -591,6 +561,16 @@
       "home": "Ipswich Town",
       "away": "Chelsea",
       "matchday": "Matchday 18"
+    },
+    {
+      "id": "fd-PL-560724",
+      "kickoff_utc": "2027-01-01T20:00:00Z",
+      "competition": "Premier League",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Leeds United",
+      "away": "Everton",
+      "matchday": "Matchday 19"
     }
   ]
 }
