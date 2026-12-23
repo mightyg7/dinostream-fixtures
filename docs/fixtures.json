@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:10:30Z",
+  "generated_at": "2026-12-23T12:52:09Z",
   "window_days": 14,
   "fixtures": [
     {
@@ -590,6 +590,96 @@
       "season": "2026-2027",
       "home": "Real Betis",
       "away": "Alav\u00e9s",
+      "matchday": "Matchday 18"
+    },
+    {
+      "id": "fd-SA-558461",
+      "kickoff_utc": "2027-01-05T17:30:00Z",
+      "competition": "Serie A",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Genoa",
+      "away": "Monza",
+      "matchday": "Matchday 18"
+    },
+    {
+      "id": "fd-SA-558462",
+      "kickoff_utc": "2027-01-05T17:30:00Z",
+      "competition": "Serie A",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Venezia FC",
+      "away": "Roma",
+      "matchday": "Matchday 18"
+    },
+    {
+      "id": "fd-PL-560732",
+      "kickoff_utc": "2027-01-05T19:30:00Z",
+      "competition": "Premier League",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Arsenal",
+      "away": "Brentford",
+      "matchday": "Matchday 20"
+    },
+    {
+      "id": "fd-PL-560735",
+      "kickoff_utc": "2027-01-05T19:30:00Z",
+      "competition": "Premier League",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Brighton Hove",
+      "away": "Bournemouth",
+      "matchday": "Matchday 20"
+    },
+    {
+      "id": "fd-PL-560736",
+      "kickoff_utc": "2027-01-05T19:30:00Z",
+      "competition": "Premier League",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Nottingham",
+      "away": "Hull City",
+      "matchday": "Matchday 20"
+    },
+    {
+      "id": "fd-PL-560738",
+      "kickoff_utc": "2027-01-05T19:30:00Z",
+      "competition": "Premier League",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Everton",
+      "away": "Aston Villa",
+      "matchday": "Matchday 20"
+    },
+    {
+      "id": "fd-SA-558464",
+      "kickoff_utc": "2027-01-05T19:45:00Z",
+      "competition": "Serie A",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Milan",
+      "away": "Fiorentina",
+      "matchday": "Matchday 18"
+    },
+    {
+      "id": "fd-PL-560739",
+      "kickoff_utc": "2027-01-05T20:15:00Z",
+      "competition": "Premier League",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Sunderland",
+      "away": "Liverpool",
+      "matchday": "Matchday 20"
+    },
+    {
+      "id": "fd-SA-558465",
+      "kickoff_utc": "2027-01-06T11:30:00Z",
+      "competition": "Serie A",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Juventus",
+      "away": "Torino",
       "matchday": "Matchday 18"
     }
   ]
