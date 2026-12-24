@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:52:09Z",
+  "generated_at": "2026-12-24T12:56:36Z",
   "window_days": 14,
   "fixtures": [
     {
@@ -681,6 +681,86 @@
       "home": "Juventus",
       "away": "Torino",
       "matchday": "Matchday 18"
+    },
+    {
+      "id": "fd-SA-558459",
+      "kickoff_utc": "2027-01-06T14:00:00Z",
+      "competition": "Serie A",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Frosinone",
+      "away": "Bologna",
+      "matchday": "Matchday 18"
+    },
+    {
+      "id": "fd-SA-558468",
+      "kickoff_utc": "2027-01-06T14:00:00Z",
+      "competition": "Serie A",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Lecce",
+      "away": "Parma",
+      "matchday": "Matchday 18"
+    },
+    {
+      "id": "fd-SA-558466",
+      "kickoff_utc": "2027-01-06T17:00:00Z",
+      "competition": "Serie A",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Atalanta",
+      "away": "Como 1907",
+      "matchday": "Matchday 18"
+    },
+    {
+      "id": "fd-PL-560737",
+      "kickoff_utc": "2027-01-06T19:30:00Z",
+      "competition": "Premier League",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Fulham",
+      "away": "Tottenham",
+      "matchday": "Matchday 20"
+    },
+    {
+      "id": "fd-PL-560740",
+      "kickoff_utc": "2027-01-06T19:30:00Z",
+      "competition": "Premier League",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Crystal Palace",
+      "away": "Chelsea",
+      "matchday": "Matchday 20"
+    },
+    {
+      "id": "fd-PL-560741",
+      "kickoff_utc": "2027-01-06T19:30:00Z",
+      "competition": "Premier League",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Ipswich Town",
+      "away": "Coventry City",
+      "matchday": "Matchday 20"
+    },
+    {
+      "id": "fd-SA-558467",
+      "kickoff_utc": "2027-01-06T19:45:00Z",
+      "competition": "Serie A",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Lazio",
+      "away": "Inter",
+      "matchday": "Matchday 18"
+    },
+    {
+      "id": "fd-PL-560733",
+      "kickoff_utc": "2027-01-06T20:15:00Z",
+      "competition": "Premier League",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Leeds United",
+      "away": "Man City",
+      "matchday": "Matchday 20"
     }
   ]
 }
