@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:05:32Z",
+  "generated_at": "2026-12-29T14:12:43Z",
   "window_days": 14,
   "fixtures": [
     {
@@ -950,6 +950,36 @@
       "season": "2026-2027",
       "home": "Osasuna",
       "away": "Bar\u00e7a",
+      "matchday": "Matchday 19"
+    },
+    {
+      "id": "fd-SA-558456",
+      "kickoff_utc": "2027-01-11T17:30:00Z",
+      "competition": "Serie A",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Cagliari",
+      "away": "Sassuolo",
+      "matchday": "Matchday 19"
+    },
+    {
+      "id": "fd-SA-558450",
+      "kickoff_utc": "2027-01-11T19:45:00Z",
+      "competition": "Serie A",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Udinese",
+      "away": "Napoli",
+      "matchday": "Matchday 19"
+    },
+    {
+      "id": "fd-PD-564815",
+      "kickoff_utc": "2027-01-11T20:00:00Z",
+      "competition": "La Liga",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Sevilla FC",
+      "away": "Celta",
       "matchday": "Matchday 19"
     }
   ]
