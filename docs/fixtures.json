@@ -1,77 +1,7 @@
 {
-  "generated_at": "2026-12-30T13:23:25Z",
+  "generated_at": "2026-12-31T13:39:29Z",
   "window_days": 14,
   "fixtures": [
-    {
-      "id": "fd-PL-560712",
-      "kickoff_utc": "2026-12-30T19:30:00Z",
-      "competition": "Premier League",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Fulham",
-      "away": "Arsenal",
-      "matchday": "Matchday 18"
-    },
-    {
-      "id": "fd-PL-560713",
-      "kickoff_utc": "2026-12-30T19:30:00Z",
-      "competition": "Premier League",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Coventry City",
-      "away": "Brentford",
-      "matchday": "Matchday 18"
-    },
-    {
-      "id": "fd-PL-560715",
-      "kickoff_utc": "2026-12-30T19:30:00Z",
-      "competition": "Premier League",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Newcastle",
-      "away": "Nottingham",
-      "matchday": "Matchday 18"
-    },
-    {
-      "id": "fd-PL-560717",
-      "kickoff_utc": "2026-12-30T19:30:00Z",
-      "competition": "Premier League",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Man United",
-      "away": "Sunderland",
-      "matchday": "Matchday 18"
-    },
-    {
-      "id": "fd-PL-560721",
-      "kickoff_utc": "2026-12-30T19:30:00Z",
-      "competition": "Premier League",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Crystal Palace",
-      "away": "Bournemouth",
-      "matchday": "Matchday 18"
-    },
-    {
-      "id": "fd-PL-560714",
-      "kickoff_utc": "2026-12-30T20:15:00Z",
-      "competition": "Premier League",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Aston Villa",
-      "away": "Liverpool",
-      "matchday": "Matchday 18"
-    },
-    {
-      "id": "fd-PL-560718",
-      "kickoff_utc": "2026-12-30T20:15:00Z",
-      "competition": "Premier League",
-      "competition_group": "big5",
-      "season": "2026-2027",
-      "home": "Ipswich Town",
-      "away": "Chelsea",
-      "matchday": "Matchday 18"
-    },
     {
       "id": "fd-PL-560724",
       "kickoff_utc": "2027-01-01T20:00:00Z",
@@ -990,6 +920,46 @@
       "season": "2026-2027",
       "home": "1. FC K\u00f6ln",
       "away": "Dortmund",
+      "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-BL1-565918",
+      "kickoff_utc": "2027-01-13T17:30:00Z",
+      "competition": "Bundesliga",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Elversberg",
+      "away": "Frankfurt",
+      "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-BL1-565912",
+      "kickoff_utc": "2027-01-13T19:30:00Z",
+      "competition": "Bundesliga",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Freiburg",
+      "away": "HSV",
+      "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-BL1-565915",
+      "kickoff_utc": "2027-01-13T19:30:00Z",
+      "competition": "Bundesliga",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Union Berlin",
+      "away": "SC Paderborn",
+      "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-BL1-565916",
+      "kickoff_utc": "2027-01-13T19:30:00Z",
+      "competition": "Bundesliga",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Bayern",
+      "away": "Leverkusen",
       "matchday": "Matchday 16"
     }
   ]
