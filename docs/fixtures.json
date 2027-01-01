@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:39:29Z",
+  "generated_at": "2027-01-01T14:09:39Z",
   "window_days": 14,
   "fixtures": [
     {
@@ -960,6 +960,16 @@
       "season": "2026-2027",
       "home": "Bayern",
       "away": "Leverkusen",
+      "matchday": "Matchday 16"
+    },
+    {
+      "id": "fd-BL1-565913",
+      "kickoff_utc": "2027-01-14T19:30:00Z",
+      "competition": "Bundesliga",
+      "competition_group": "big5",
+      "season": "2026-2027",
+      "home": "Schalke",
+      "away": "Bremen",
       "matchday": "Matchday 16"
     }
   ]
